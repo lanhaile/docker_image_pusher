@@ -1,1 +1,1 @@
-ghcr.io/syv-ai/hyperqwen:latest
+docker pull vllm/vllm-openai:qwen4
