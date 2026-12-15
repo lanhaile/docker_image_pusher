@@ -1,1 +1,1 @@
-vllm/vllm-openai:qwen4
+quay.io/ascend/vllm-ascend:v0.34.0rc1
